@@ -1,0 +1,113 @@
+
+*{ 
+    font-family: "poppins", serif, sans-serif;
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    padding-top: 20px;
+    padding-left: 100px;
+    padding-right: 100px;
+}
+
+
+.circulo {                     /*circulo grande verde na lateral direita do site*/
+    background-color: #017143;
+    width: 100%;  /*TAMANHO*/
+    height: 100%;   /*altura*/  
+    position: absolute;
+    top:0px;
+    left: 0px;
+    clip-path: circle(600px at right 800px);    /*pega o div e cria uma forma com ele. nesse caso circulo*/
+    z-index: -1;        /*DEFINE A PRIORIDADE DO QUE APARECE NA FRENTE*/     
+}
+
+.caixa-conteudo {   /*caixa que engloba todas as outras*/
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+h2 {
+    color: #333333;
+    font-size: 60px;
+    font-weight: 600;
+}
+
+p {
+    font-size: 16px;
+}
+
+button {
+    background-color: #017143;
+    color: #ffff;
+    padding: 10px;
+    border-radius: 40px;
+    border: none;
+    margin-top: 30px;       /*DISTANCIA DO ITEM ATRAVES DAS MARGENS DA PAGINA*/
+    cursor: pointer;        /*ALTERAR O CURSOR AO PASSAR POR CIMA do item*/
+    transition: 0.5s;       /*PERIODO DE MUDANÇA DO HOVER AO PASSAR O MOUSE POR CIMA*/
+}
+
+.caixa-imagem {
+    width: 600px;
+    display: flex;
+    justify-content: flex-end;
+    margin-top: 200px;
+}
+
+.caixa-menu {
+    display: flex;
+    justify-content: center;
+    gap: 20px;  
+            }
+                .botao-menu {
+                            width: 80px;
+                            cursor: pointer;
+                            }
+
+
+.caixa-texto {
+        width: 600px;   
+    }
+
+
+
+
+.copo {
+    width: 340px;
+}
+
+
+
+
+
+.botao-menu:hover {
+    transform: translatey(-30px);
+    transition: 1s;
+}
+
+
+
+
+
+
+
+button:hover {
+    background-color: #002d1a;
+}
+
+
+
+span {
+    color: #017143;
+    font-weight: 900;  /*TAMANHO DA FONTE*/
+    font-size: 70px;   
+
+}
+
+
+
